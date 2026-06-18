@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fa">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فرم ثبت‌نام کاربر</title>
+    <style>
+        body {
+            font-family: 'B Yekan', sans-serif;
+            margin: 20px;
+        }
+    </style>
+</head>
+
+<body dir="rtl">
+    <form>
+        <fieldset>
+            <legend>اطلاعات ارسال و پرداخت</legend>
+            <label for="province">استان</label>
+            <input type="text" list="provinces" id='province' name="province" required>
+            <datalist id='provinces'>
+                <option value="mazandaran">مازندران</option>
+                <option value="tehran">تهران</option>
+                <option value="shiraz">شیراز</option>
+                <option value="mashhad">مشهد</option>
+            </datalist>
+            <label for="address">ادرس</label>
+            <textarea id="address" name='address' rows="4"></textarea>
+            <label for="self_delivery">خودم بسته را تحویل می گیرم</label>
+            <input type="checkbox" id="self_delivery" value="true">
+            <label for='mellat'>ملت</label>
+            <input type="radio" id="mellat" name="payment" value="mellat" checked required>
+            <label for='saderat'>صادرات</label>
+            <input type="radio" id="saderat" name="payment" value="saderat">
+            <label for='parsian'>پارسیان</label>
+            <input type="radio" id="parsian" name="payment" value="parsian" >
+            <button type="submit" id="submit">ثبت سفارش</button>
+        </fieldset>
+    </form>
+
+
+</body>
+
+</html>
